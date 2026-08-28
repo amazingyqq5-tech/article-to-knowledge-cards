@@ -1,0 +1,1 @@
+The Pomodoro Technique is a time management method that uses a timer to break work into intervals, traditionally 25 minutes long, separated by short breaks. Each interval is called a "pomodoro," named after the Italian word for tomato, after the tomato-shaped kitchen timer the inventor used.
